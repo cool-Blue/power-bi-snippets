@@ -1,0 +1,1 @@
+Provider=MSOLAP.8;Integrated Security=SSPI;Persist Security Info=False;Initial Catalog=306a489e-d1cc-4b79-8c01-fe1c18cfa274;Data Source=localhost:62557;Update Isolation Level=2

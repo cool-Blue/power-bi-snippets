@@ -1,0 +1,16 @@
+ASW Schema Def/~$dspffd.xlsx
+Product/.idea/workspace.xml
+Product/.idea/Product.iml
+Product/.idea/encodings.xml
+Product/.idea/modules.xml
+*.xl*
+*.csv
+*.pbix
+.project
+.dbeaver*
+Scripts/*
+.idea/*
+Test*
+*.log
+*.csv
+*.vsdx

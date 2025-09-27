@@ -1,0 +1,22 @@
+ColumnSegmentsSelected:=ISFILTERED ( 'Column Segments'[BITS_COUNT] ) || ISFILTERED ( 'Column Segments'[BOOKMARK_BITS_COUNT] ) || ISFILTERED ( 'Column Segments'[COMPRESSION_TYPE] ) 
+|| ISFILTERED ( 'Column Segments'[PARTITION_NAME] )
+|| ISFILTERED ( 'Column Segments'[SEGMENT_NUMBER] )
+|| ISFILTERED ( 'Column Segments'[TABLE_PARTITION_NUMBER] )
+|| ISFILTERED ( 'Column Segments'[VERTIPAQ_STATE] )
+
+ColumnsHierarchiesSelected:=ISFILTERED ( 'Column Hierarchies'[STRUCTURE_NAME] )
+
+Rows:=SUMX (
+        SUMMARIZE (
+            'Column Segments',
+            'Column Segments'[TABLE_NAME],
+            'Column Segments'[PARTITION_NAME],
+            'Column Segments'[SEGMENT_NUMBER]
+        ),
+        CALCULATE (
+            AVERAGEX (
+                'Column Segments',
+                'Column Segments'[SEGMENT_ROWS]
+            )
+        )
+    )

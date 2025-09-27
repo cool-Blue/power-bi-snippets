@@ -1,0 +1,30 @@
+
+EVALUATE
+SELECTCOLUMNS ( 
+    FILTER ( 'Columns Metadata', LEN ( 'Columns Metadata'[Expression] ) > 0 ),
+    "Table", 'Columns Metadata'[Table],
+    "Column", 'Columns Metadata'[ExplicitName],
+    "DAX Expression", "=" & 'Columns Metadata'[Expression],
+    "Description", 'Columns Metadata'[Description],
+    "DisplayFolder", 'Columns Metadata'[DisplayFolder],
+    "IsHidden", 'Columns Metadata'[IsHidden],
+    "FormatString", 'Columns Metadata'[FormatString],
+    "DataCategory", 'Columns Metadata'[DataCategory],
+    "Unique", 'Columns Metadata'[IsUnique],
+    "Nullable", 'Columns Metadata'[IsNullable],
+    "KeepUniqueRows", 'Columns Metadata'[KeepUniqueRows]
+)
+ORDER BY 
+    [Table],
+    [Column]
+
+
+
+
+select
+   Object,
+   object_type,
+   referenced_object,
+   referenced_object_type
+from $SYSTEM.DISCOVER_CALC_DEPENDENCY
+order by object

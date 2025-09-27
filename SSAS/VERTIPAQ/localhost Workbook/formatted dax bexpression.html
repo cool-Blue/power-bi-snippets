@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1,viewport-fit=cover">
+
+    <meta name="msapplication-config"
+        content="https://www.daxformatter.com/wp-content/themes/daxformatter/browserconfig.xml">
+    <meta name="msapplication-TileColor" content="#e14e37">
+    <meta name="msapplication-TileImage"
+        content="https://www.daxformatter.com/wp-content/themes/daxformatter/images/tile-128.png">
+
+    <link rel="icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-16.png"
+        sizes="16x16">
+    <link rel="icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-32.png"
+        sizes="32x32">
+    <link rel="icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-96.png"
+        sizes="96x96">
+    <link rel="icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-128.png"
+        sizes="128x128">
+    <link rel="icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-228.png"
+        sizes="228x228">
+
+    <link rel="shortcut icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-196.png"
+        sizes="196x196">
+
+    <link rel="apple-touch-icon" href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-120.png">
+    <link rel="apple-touch-icon" sizes="152x152"
+        href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167"
+        href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="https://www.daxformatter.com/wp-content/themes/daxformatter/images/icon-180.png">
+
+    <meta name="description"
+        content="DAX Formatter is a free tool that transform your raw DAX formulas into clean, beautiful and readable code.">
+
+    <title>DAX Formatter by SQLBI</title>
+
+    <link rel="stylesheet" href="https://www.daxformatter.com/wp-content/themes/daxformatter/style.css">
+
+</head>
+
+<body class="home blog embedded post-fixed-bug-with-initial-comments">
+    <div class="result">
+        <div class="formatted">[#@$]&nbsp;=<br><span class="Keyword" style="color:#035aca">CALCULATE</span><span
+                class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">SUMX</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>openOrCurrentOrderLines,<br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">IF</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;[Order&nbsp;Status]&nbsp;=&nbsp;<span class="Number"
+                style="color:#EE7F18">20</span>,&nbsp;[Amount]&nbsp;*&nbsp;<span class="Keyword"
+                style="color:#035aca">RELATED</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;Order_Types[Sign]&nbsp;<span class="Parenthesis" sty
+                le="color:#808080">)</span>&nbsp;<span class="Parenthesis" style="color:#808080">)</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">ALL</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Current&nbsp;Month'[YYYYMM]&nbsp;<span
+                class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">SUMX</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>openOrCurrentOrderLines,<br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+                ;&nbsp;&nbsp;</span><span class="Keyword" style="color:#035aca">IF</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;[Order&nbsp;Status]&nbsp;=&nbsp;<span class="Number"
+                style="color:#EE7F18">18</span>,&nbsp;[Amount]&nbsp;*&nbsp;<span class="Keyword"
+                style="color:#035aca">RELATED</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;Order_Types[Sign]&nbsp;<span class="Parenthesis"
+                style="color:#808080">)</span>&nbsp;<span class="Parenthesis" style="color:#808080">)</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">ALL</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Current&nbsp;Month'[YYYYMM]&nbsp;<span
+                class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword" style="co
+lor:#035aca">CALCULATE</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">SUMX</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>openOrCurrentOrderLines,<br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">IF</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;[Order&nbsp;Status]&nbsp;=&nbsp;<span class="Number"
+                style="color:#EE7F18">10</span>,&nbsp;[Amount]&nbsp;*&nbsp;<span class="Keyword"
+                style="color:#035aca">RELATED</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;Order_Types[Sign]&nbsp;<span class="Parenthesis"
+                style="color:#808080">)</span>&nbsp;<span class="Parenthesis" style="color:#808080">)</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Pa
+renthesis" style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">ALL</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Current&nbsp;Month'[YYYYMM]&nbsp;<span
+                class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">SUMX</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>openOrCurrentOrderLines,<br><span
+                class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">IF</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;[Order&nbsp;Status]&
+            nbsp;=&nbsp;<span class="Number" style="color:#EE7F18">50</span>,&nbsp;[Amount]&nbsp;*&nbsp;<span
+                class="Keyword" style="color:#035aca">RELATED</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;Order_Types[Sign]&nbsp;<span class="Parenthesis"
+                style="color:#808080">)</span>&nbsp;<span class="Parenthesis" style="color:#808080">)</span><br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="Keyword" style="color:#035aca">ALL</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Current&nbsp;Month'[YYYYMM]&nbsp;<span
+                class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                class="
+Keyword" style="color:#035aca">SUMX</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;openOrCurrentOrderLines,&nbsp;<span class="Keyword"
+                style="color:#035aca">IF</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;[Order&nbsp;Status]&nbsp;=&nbsp;<span class="Number"
+                style="color:#EE7F18">45</span>,&nbsp;[Margin]&nbsp;<span class="Parenthesis"
+                style="color:#808080">)</span>&nbsp;<span class="Parenthesis" style="color:#808080">)</span>,<br><span
+                class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                style="color:#035aca">ALL</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Current&nbsp;Month'[YYYYMM]&nbsp;<span
+                class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                style="color:#808080">&nbsp;(</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+            < span class="Keyword" style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                    style="color:#49b0af">s</span>&nbsp;=&nbsp;[Order&nbsp;Amount&nbsp;Signed&nbsp;Current&nbsp;Month]&nbsp;<span
+                    class="Keyword" style="color:#035aca">RETURN</span>&nbsp;<span class="Variable"
+                    style="color:#49b0af">s</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="Keyword" style="color:#035aca">ALL</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Date'[YYYYMM]&nbsp;<span class="Parenthesis"
+                    style="color:#808080">)</span><br><span class="Parenthesis"
+                    style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                    style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="Keyword" style="color:#035aca">DIVIDE</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;[Orders&nbsp;Current&nbsp;Month&nbsp;Opening&nbsp;YTD],&nbsp;[Work&nbsp;
+                Days&nbsp;YTD&nbsp;Month&nbsp;Opening]&nbsp;<span class="Parenthesis"
+                    style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="Keyword" style="color:#035aca">FILTER</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                    style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                    style="color:#808080">)</span>,&nbsp;[YYYYMM]&nbsp;&lt;&nbsp;[nowYYYYMM]&nbsp;<span
+                    class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                    style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                    style="color:#035aca">SUM</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[Sales&nbsp;Amount]&nbsp;<span
+                    class="Parenthesis"
+                    style="color:#808080">)</span>&nbsp;+&nbsp;[Sales&nbsp;Pending]<br>[#@$]&nbsp;=<br><span
+                    class="Keyword" style="color:#035aca">VAR</span>&nbsp;<span class="Va
+riable" style="color:#49b0af">rr</span>&nbsp;=&nbsp;[Margin&nbsp;Run&nbsp;Rate&nbsp;YTD]<br><span class="Keyword"
+                    style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                    style="color:#49b0af">wd</span>&nbsp;=<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="Keyword" style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span><br><span
+                    class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                    style="color:#035aca">SUM</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[Work&nbsp;Days]&nbsp;<span
+                    class="Parenthesis" style="color:#808080">)</span>,<br><span
+                    class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                    style="color:#035aca">FILTER</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span><br><span
+                    class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</spa n><span class="Keyword"
+                        style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,<br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span>[YYYYMM]&nbsp;&lt;=&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span><br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                        style="color:#808080">)</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="Parenthesis" style="color:#808080">)</span><br><span class="Keyword"
+                        style="color:#035aca">RETURN</span><br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">CALCULATE</span><span class="Pa
+renthesis" style="color:#808080">&nbsp;(</span><br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">IF</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>&nbsp;&gt;=&nbsp;[nowYYYYMM],&nbsp;<span
+                        class="Variable" style="color:#49b0af">rr</span>&nbsp;*&nbsp;<span class="Variable"
+                        style="color:#49b0af">wd</span>,&nbsp;<span class="Keyword"
+                        style="color:#035aca">BLANK</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span><span class="Parenthesis"
+                        style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="Parenthesis" style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                        style="colo
+r:#035aca">CALCULATE</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">DIVIDE</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;[Margin&nbsp;Current&nbsp;Month&nbsp;Opening&nbsp;YTD],&nbsp;[Work&nbsp;Days&nbsp;YTD&nbsp;Month&nbsp;Opening]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>,<br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">FILTER</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,&nbsp;[YYYYMM]&nbsp;&lt;&nbsp;[nowYYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                        style="color:#808080">)</span><br>[#@$]&nbsp;=<br>
+                    <spa n class="Keyword" style="color:#035aca">CALCULATE
+                </span><span class="Parenthesis" style="color:#808080">&nbsp;(</span><br><span
+                    class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                    style="color:#035aca">SUM</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[_MARGIN]&nbsp;<span class="Parenthesis"
+                    style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                    class="Keyword" style="color:#035aca">FILTER</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                    style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                    style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                    style="color:#808080">)</span>,&nbsp;[YYYYMM]&nbsp;&lt;&nbsp;[nowYYYYMM]&nbsp;<span
+                    class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                    style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                    style="color:#035aca">VAR</span>&nbsp;<sp an class="Variable" style="color:#49b0af">
+                    maxDate</span>&nbsp;=<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">INT</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAXX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales',&nbsp;<span class="Keyword"
+                        style="color:#035aca">IF</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;[Sales&nbsp;Amount]&nbsp;&lt;&gt;&nbsp;<span
+                        class="Number" style="color:#EE7F18">0</span>,&nbsp;[YYYYMM]&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span><br><span class="Keyword"
+                        style="color:#035aca">RETURN</span><br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">CALCULATE</span><span class="Parenthesis" style="color:#80808
+0">&nbsp;(</span><br><span class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">IF</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>&nbsp;&lt;=&nbsp;<span class="Variable"
+                        style="color:#49b0af">maxDate</span>,&nbsp;[Sales&nbsp;Amount&nbsp;Including&nbsp;Stat&nbsp;45]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>,<br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">FILTER</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span><br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">ALLSELECTED</span>
+                    < span class="Parenthesis" style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>,<br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span>[YYYYMM]&nbsp;&lt;=&nbsp;<span
+                            class="Keyword" style="color:#035aca">MAX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="Parenthesis" style="color:#808080">)</span><br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                            style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                            style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                            style="color:#49b0af">rr</span>&nbsp;=&nbsp;[Sales&nbsp;Run&nbsp;Rate&nbsp;YTD]<br><span
+                            class="Keyword" style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                            style="color:#49b0af">wd</span>&nbsp;=<br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">SUM</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[Work&nbsp;Days]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>,<br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">FILTER</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span cla ss="Parenthesis"
+                            style="color:#808080">)</span>,<br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span>[YYYYMM]&nbsp;&lt;=&nbsp;<span
+                            class="Keyword" style="color:#035aca">MAX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="Parenthesis" style="color:#808080">)</span><br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                            style="color:#808080">)</span><br><span class="Keyword"
+                            style="color:#035aca">RETURN</span><br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#
+035aca">IF</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                            style="color:#035aca">MAX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>&nbsp;&gt;=&nbsp;[nowYYYYMM],&nbsp;<span
+                            class="Variable" style="color:#49b0af">rr</span>&nbsp;*&nbsp;<span class="Variable"
+                            style="color:#49b0af">wd</span>,&nbsp;<span class="Keyword"
+                            style="color:#035aca">BLANK</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><span class="Parenthesis"
+                            style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="Parenthesis" style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                            style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                            style="color:#49b0af">rr</span>&nbsp;=&nbsp;[Sales&nbsp;Run&nbsp;Rate&nbsp;YTD]<br><span
+                            class="Keyword" style="co
+lor:#035aca">RETURN</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">IF</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                            style="color:#035aca">MAX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                            class="Parenthesis"
+                            style="color:#808080">)</span>&nbsp;&gt;&nbsp;'Dim&nbsp;Months'[nowYYYYMM],&nbsp;<span
+                            class="Variable" style="color:#49b0af">rr</span>,&nbsp;<span class="Keyword"
+                            style="color:#035aca">BLANK</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><span class="Parenthesis"
+                            style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                            style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">DIVIDE</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;[Sales&nbsp;Current&nbsp;Month&nbsp;Opening&nbsp;YTD],&nbsp;[Work&nbsp;Days&nbsp;YTD&nbsp;Month&nbsp;Opening]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>,<br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">FILTER</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                            style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span>,&nbsp;[YYYYMM]&nbsp;&lt;&nbsp;[nowYYYYMM]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                            style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                            style="color:#035aca">VAR</span>&nbsp;<span class="Variable"
+                            style="color:#49b0af">maxDate</span>&nbsp;=<br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword" style="co
+lor:#035aca">INT</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                            style="color:#035aca">MAXX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales',&nbsp;<span class="Keyword"
+                            style="color:#035aca">IF</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;[Sales&nbsp;Amount]&nbsp;&lt;&gt;&nbsp;<span
+                            class="Number" style="color:#EE7F18">0</span>,&nbsp;[YYYYMM]&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span><br><span class="Keyword"
+                            style="color:#035aca">RETURN</span><br><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">IF</span>
+                        <span class="Parenthesis" style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                            style="color:#035aca">MAX</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>&nbsp;&lt;=&nbsp;<span class="Variable"
+                            style="color:#49b0af">maxDate</span>,&nbsp;<span class="Keyword"
+                            style="color:#035aca">SUM</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[_MARGIN]&nbsp;<span
+                            class="Parenthesis" style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                            style="color:#808080">)</span>,<br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">FILTER</span><span class="Parenthesis"
+                            style="color:#808080">&nbsp;(</span><br><span
+                            class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                            class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                            style="color:#035aca">ALLSELECTED</ span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,<br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span>[YYYYMM]&nbsp;&lt;=&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'[YYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span><br><span
+                        class="indent8">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Parenthesis"
+                        style="color:#808080">)</span><br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="Parenthesis" style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                        style="color:#035aca">DIVIDE</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">SUM</span><span class="Parenthesis" style="color:#808080">&nbsp
+                        ;(</span>&nbsp;'YTD&nbsp;Sales'[_MARGIN]&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,&nbsp;<span class="Keyword" style="color:#035aca">SUM</span><span
+                        class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[Sales&nbsp;Amount]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                        style="color:#035aca">IF</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span><br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">VALUE</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">MAX</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[YYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>&nbsp;&lt;=&nbsp;<span class="Keyword" style="c
+olor:#035aca">VALUE</span><span class="Parenthesis" style="color:#808080">&nbsp;(</span>&nbsp;[nowYYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>,<br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">SUM</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[_MARGIN]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span>,<br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">BLANK</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span><span class="Parenthesis"
+                        style="color:#808080">)</span><br><span class="Parenthesis"
+                        style="color:#808080">)</span><br>[#@$]&nbsp;=<br><span class="Keyword"
+                        style="color:#035aca">CALCULATE</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span><br><span
+                        class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="Keyword"
+                        style="color:#035aca">SUM</span><span class="Parenthesis" style="color:#8080
+80">&nbsp;(</span>&nbsp;'YTD&nbsp;Sales'[Sales&nbsp;Amount]&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,<br><span class="indent4">&nbsp;&nbsp;&nbsp;&nbsp;</span><span
+                        class="Keyword" style="color:#035aca">FILTER</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;<span class="Keyword"
+                        style="color:#035aca">ALLSELECTED</span><span class="Parenthesis"
+                        style="color:#808080">&nbsp;(</span>&nbsp;'Dim&nbsp;Months'&nbsp;<span class="Parenthesis"
+                        style="color:#808080">)</span>,&nbsp;[YYYYMM]&nbsp;&lt;&nbsp;[nowYYYYMM]&nbsp;<span
+                        class="Parenthesis" style="color:#808080">)</span><br><span class="Parenthesis"
+                        style="color:#808080">)</span>
+        </div>
+    </div> <a href="https://www.daxformatter.com/" target="_top"><img
+            src="https://www.daxformatter.com/wp-content/themes/daxformatter/images/daxformatter.svg"
+            alt="Code beautified with DAX Formatter by SQLBI" class="badge" width="78" height="24"></a>
+
+
+
+
+
+
+
+</body>
+
+</html>

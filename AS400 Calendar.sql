@@ -1,0 +1,43 @@
+WITH CTE AS (
+    Select
+        CLCPCT,
+        CLDATE,
+        CLPBHD
+    FROM BLP800CFBL.SRBCLD SRBCLD
+    WHERE CLCAID = '*DFT'
+        AND CLDATE BETWEEN :from AND :to
+    ORDER BY CLDATE ASC
+),
+CALENDAR AS (
+	SELECT
+	    CTE.CLCPCT,
+	    CTE.CLDATE,
+	    CTE.CLPBHD,
+	    MIN ( CTE2.CLDATE ) AS NEXT_WORK_DATE
+	FROM CTE
+	LEFT OUTER JOIN CTE CTE2
+	ON CTE2.CLDATE >= CTE.CLDATE AND CTE2.CLCPCT <> 0.00
+	GROUP BY
+	    CTE.CLCPCT,
+	    CTE.CLDATE,
+	    CTE.CLPBHD
+	ORDER BY CTE.CLDATE ASC
+)
+SELECT * FROM CALENDAR WHERE CLDATE BETWEEN 20200620 AND 20200625
+
+SELECT
+	CLCAID	"Calendar ID",
+	CLDATE	"Date",
+	CLCWEK	"Week/Day (CCYYWWD)",
+	CLFRDN	"Fixed relative day number",
+	CLRDNO	"Relative day number only workdays",
+	CLNRDN	"Work field relative day number",
+	CLCPCT	"Capacity/Day",
+	CLMONT	"Month (CCYYMM)",
+	CLYEAR	"Year",
+	CLRELW	"Relative week number",
+	CLRELM	"Relative month number",
+	CLRELY	"Relative year number",
+	CLPBHD	"Public holiday Y/N"
+FROM BLP800CFBL.SROCLD
+WHERE CLCAID = '*DFT' AND CLDATE > 20200000 AND CLDATE < 20240000

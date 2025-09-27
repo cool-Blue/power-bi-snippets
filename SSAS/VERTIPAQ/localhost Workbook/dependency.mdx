@@ -1,0 +1,7 @@
+select
+   Object,
+   object_type,
+   referenced_object,
+   referenced_object_type
+from $SYSTEM.DISCOVER_CALC_DEPENDENCY
+order by object

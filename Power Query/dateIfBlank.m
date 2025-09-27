@@ -1,0 +1,1 @@
+(d) => if d = null then DateTime.LocalNow() else d
